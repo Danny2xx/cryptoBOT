@@ -1,0 +1,32 @@
+# Prometheus alert rules (E5-US2). Visible at http://127.0.0.1:9090/alerts.
+# To get notifications (email/Slack), add an Alertmanager; not configured yet.
+groups:
+  - name: ctb
+    rules:
+      - alert: FeedStale
+        expr: ctb_feed_age_seconds > 30
+        for: 0m
+        labels: {severity: page}
+        annotations: {summary: "Market feed {{ $labels.feed }} stale for >30s"}
+      - alert: TradingHalted
+        expr: ctb_halted == 1
+        labels: {severity: page}
+        annotations: {summary: "Kill switch halted trading"}
+      - alert: DrawdownHigh
+        expr: ctb_drawdown > 0.10
+        labels: {severity: warn}
+        annotations: {summary: "Aggregate drawdown above 10%"}
+      - alert: ErrorRate
+        expr: sum(rate(ctb_errors_total[5m])) > 0.05
+        for: 5m
+        labels: {severity: warn}
+        annotations: {summary: "Engine errors above 3/minute for 5 minutes"}
+      - alert: RiskRejectSpike
+        expr: sum(increase(ctb_risk_rejects_total[1h])) > 20
+        labels: {severity: warn}
+        annotations: {summary: "More than 20 risk rejects in the last hour"}
+      - alert: EngineDown
+        expr: up{job="ctb-engine"} == 0
+        for: 1m
+        labels: {severity: page}
+        annotations: {summary: "Engine metrics endpoint unreachable"}

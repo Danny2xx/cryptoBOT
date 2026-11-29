@@ -2,3 +2,6 @@ redis
 psycopg2-binary
 python-dotenv
 alpaca-py>=0.30
+numpy>=1.26
+web3>=7.0
+prometheus-client>=0.20

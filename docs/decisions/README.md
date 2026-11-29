@@ -13,7 +13,9 @@ doesn't need to re-derive them, and gives the PM/sponsor a paper trail for phase
 | # | Decision | Status |
 |---|----------|--------|
 | [0001](0001-event-bus-and-datastore.md) | Event bus & data store: Redis + TimescaleDB via Docker | Decided — VPS/homelab question open |
-| [0002](0002-interim-ma200-paper-bot.md) | Interim MA200 paper bot on Alpaca (paper only) | Decided |
+| [0002](0002-interim-ma200-paper-bot.md) | Interim MA200 paper bot on Alpaca (paper only) | Decided; rules since ported to the TA strategy |
+| [0003](0003-engine-fill-model-and-risk.md) | One engine for backtest/paper/live; next-bar fills; risk before venue | Decided |
+| [0004](0004-dev-default-venue.md) | Dev default venue: Uniswap v3 on Base | Proposed: pending the Epic 0 gate |
 
 ## Format for new entries
 

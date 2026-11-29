@@ -58,7 +58,7 @@ def journal(cfg):
     return Journal(cfg.db_path)
 
 
-# --- strategy rules -------------------------------------------------------
+# --- strategy rules -------------------------------------------------------------------
 
 
 def ma_of(last_close):
@@ -94,7 +94,7 @@ def test_insufficient_history(cfg):
         evaluate(make_bars(103, n=150), False, cfg)
 
 
-# --- run loop -------------------------------------------------------------
+# --- run loop -------------------------------------------------------------------------
 
 
 def test_dry_run_never_submits(cfg, journal):

@@ -17,6 +17,8 @@ htmlcov/
 # Logs
 *.log
 
-# Paper bot runtime state (SQLite journal) and kill-switch file
+# Runtime state: journals, engine state, kill-switch file, downloaded history,
+# trained models. Generated reports go in reports/; curated ones in docs/reports/.
 runtime/
+/reports/
 PAUSE

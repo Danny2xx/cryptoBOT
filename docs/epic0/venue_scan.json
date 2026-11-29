@@ -1,0 +1,176 @@
+{
+  "generated_at": "2026-11-29T14:32:34+00:00",
+  "native_prices_usd": {
+    "ethereum": 1652.2747176,
+    "solana": 71.7468072,
+    "binancecoin": 552.1037208
+  },
+  "candidates": [
+    {
+      "venue": "Uniswap v3/v4 \u00b7 Ethereum",
+      "chain": "ethereum",
+      "dex_volume_24h_usd": 356033557,
+      "dex_volume_30d_usd": 28088129591,
+      "swap_gas_usd": 0.023952949089362945,
+      "pairs": [
+        {
+          "symbol": "USDC-WETH",
+          "project": "uniswap-v3",
+          "fee_tier": "0.05%",
+          "tvl_usd": 66496723,
+          "volume_1d_usd": 22641723.97852,
+          "pool_id": "665dc8bc-c79d-4800-97f7-304bf368e547"
+        },
+        {
+          "symbol": "USDC-USDT",
+          "project": "uniswap-v3",
+          "fee_tier": "0.01%",
+          "tvl_usd": 33307494,
+          "volume_1d_usd": 4183664.47711,
+          "pool_id": "e737d721-f45c-40f0-9793-9f56261862b9"
+        }
+      ]
+    },
+    {
+      "venue": "Uniswap v3/v4 \u00b7 Arbitrum",
+      "chain": "arbitrum",
+      "dex_volume_24h_usd": 40694927,
+      "dex_volume_30d_usd": 3604695108,
+      "swap_gas_usd": 0.0049617809769528,
+      "pairs": [
+        {
+          "symbol": "WETH-USDC",
+          "project": "uniswap-v3",
+          "fee_tier": "0.05%",
+          "tvl_usd": 22385649,
+          "volume_1d_usd": 8542042.82251,
+          "pool_id": "a14bd201-764c-40a5-86b8-2928b2461232"
+        },
+        {
+          "symbol": "USDC-USDT",
+          "project": "uniswap-v3",
+          "fee_tier": "0.01%",
+          "tvl_usd": 856045,
+          "volume_1d_usd": 860937.84406,
+          "pool_id": "ba3fb5f5-684e-4834-afca-d58668395b02"
+        }
+      ]
+    },
+    {
+      "venue": "Uniswap v3/v4 \u00b7 Base",
+      "chain": "base",
+      "dex_volume_24h_usd": 99293602,
+      "dex_volume_30d_usd": 7023390851,
+      "swap_gas_usd": 0.0014878673523960808,
+      "pairs": [
+        {
+          "symbol": "WETH-USDC",
+          "project": "uniswap-v3",
+          "fee_tier": "0.3%",
+          "tvl_usd": 93029694,
+          "volume_1d_usd": 23453299.8201,
+          "pool_id": "b99bcdf5-1350-4269-981e-0e9b5cccb007"
+        },
+        {
+          "symbol": "USDC-USDT",
+          "project": "uniswap-v3",
+          "fee_tier": "0.01%",
+          "tvl_usd": 248646,
+          "volume_1d_usd": 272642.49895,
+          "pool_id": "ca2132ac-cd06-4b04-8130-ff2cd07ab934"
+        }
+      ]
+    },
+    {
+      "venue": "Aerodrome \u00b7 Base",
+      "chain": "base",
+      "dex_volume_24h_usd": 78053469,
+      "dex_volume_30d_usd": 3418488985,
+      "swap_gas_usd": 0.0014878673523960808,
+      "pairs": [
+        {
+          "symbol": "WETH-USDC",
+          "project": "aerodrome-slipstream",
+          "fee_tier": "CL100 - 0.0162%",
+          "tvl_usd": 2108186,
+          "volume_1d_usd": 2072192.15863,
+          "pool_id": "10137e20-efbc-4e15-a733-17ecb52c48e8"
+        },
+        {
+          "symbol": "USDC-USDT",
+          "project": "aerodrome-slipstream",
+          "fee_tier": "CL1 - 0.0008%",
+          "tvl_usd": 451565,
+          "volume_1d_usd": 1861465.8903,
+          "pool_id": "ba557f7e-f287-45a9-bc37-8f3a24ca05c7"
+        },
+        {
+          "symbol": "USDC-USDBC",
+          "project": "aerodrome-slipstream",
+          "fee_tier": "CL1 - 0.01%",
+          "tvl_usd": 50728,
+          "volume_1d_usd": 109667.00945,
+          "pool_id": "a520562f-03b9-4502-bea1-fba48b05099d"
+        }
+      ]
+    },
+    {
+      "venue": "PancakeSwap v3 \u00b7 BNB Chain",
+      "chain": "bsc",
+      "dex_volume_24h_usd": 411954623,
+      "dex_volume_30d_usd": 18901697572,
+      "swap_gas_usd": 0.004140777906,
+      "pairs": [
+        {
+          "symbol": "WBNB-BUSD",
+          "project": "pancakeswap-amm",
+          "fee_tier": null,
+          "tvl_usd": 943652,
+          "volume_1d_usd": null,
+          "pool_id": "1ba6ccca-7122-47ce-854e-06883f9b2897"
+        },
+        {
+          "symbol": "USDT-WBNB",
+          "project": "pancakeswap-amm",
+          "fee_tier": null,
+          "tvl_usd": 320323,
+          "volume_1d_usd": null,
+          "pool_id": "a3878e88-0c9f-49ef-adbc-da5fe048192d"
+        },
+        {
+          "symbol": "USDT-USDC",
+          "project": "pancakeswap-amm",
+          "fee_tier": null,
+          "tvl_usd": 29140,
+          "volume_1d_usd": null,
+          "pool_id": "01154cd5-0642-40cd-b1cf-1de07ffaff4c"
+        }
+      ]
+    },
+    {
+      "venue": "Raydium \u00b7 Solana",
+      "chain": "solana",
+      "dex_volume_24h_usd": 84139046,
+      "dex_volume_30d_usd": 4382558659,
+      "swap_gas_usd": 0.003946074396,
+      "pairs": [
+        {
+          "symbol": "WSOL-USDC",
+          "project": "raydium-amm",
+          "fee_tier": "Standard - 0.25%",
+          "tvl_usd": 12365677,
+          "volume_1d_usd": 1307217.91363,
+          "pool_id": "12edc6f3-4926-4b4f-b97c-38ef6a458574"
+        },
+        {
+          "symbol": "USDC-USDT",
+          "project": "raydium-amm",
+          "fee_tier": "Concentrated - 0.01%",
+          "tvl_usd": 1801456,
+          "volume_1d_usd": 1552182.07107,
+          "pool_id": "8ad76d42-6247-42f2-8281-5d59cb77b8b3"
+        }
+      ]
+    }
+  ]
+}

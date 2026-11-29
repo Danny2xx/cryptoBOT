@@ -22,6 +22,13 @@ instead of living as a separate project.
   end-to-end harness for strategy → risk → execution → journal while Epic 0 and Epic 2 are open.
 - The run journal uses SQLite at `runtime/journal.db` (git-ignored) for now, not TimescaleDB.
 
+## Update (2026-11-29)
+
+The MA200 rules now also run on the common strategy interface as the TA rule
+`ma_band` (`ta_ma200_band` in `config/default.toml`), backtested next to the other
+strategies. A test checks that it agrees with the original `evaluate()`. The
+standalone Alpaca bot is kept as-is for reference.
+
 ## Consequences
 
 - When the common strategy interface (E3-US1, `receive(market_state) -> Optional[Orders]`)
