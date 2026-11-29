@@ -1,0 +1,2 @@
+strategy,pair,side,qty,limit_price,client_order_id,reason,fill_price,fill_qty,fee,gas,venue_order_id,fill_ts
+baseline_buy_and_hold,WETH/USDC,BUY,2.6010149266407625,,baseline_buy_and_hold-20220101T000000-BUY-1,buy and hold,3769.894005,2.6010149266407625,4.902775289429263,0.02,paper-1,2022-01-02T00:00:00+00:00

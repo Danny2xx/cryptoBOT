@@ -34,6 +34,62 @@ services:
     volumes:
       - .:/app
 
+  # Paper trading on live DEX data:  docker compose --profile paper up -d
+  paper:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile
+    container_name: ctb-paper
+    command: ["python", "-m", "engine.main", "paper"]
+    restart: unless-stopped
+    depends_on:
+      - timescaledb
+      - redis
+    env_file:
+      - .env
+    environment:
+      DASHBOARD_HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:8080:8080"   # dashboard (localhost only)
+      - "127.0.0.1:9100:9100"   # Prometheus metrics
+    volumes:
+      - .:/app
+    profiles: ["paper"]
+
+  # ML model server (E6-US1):  python -m ml.train --data ... first, then
+  # docker compose --profile ml up -d
+  ml:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile
+    container_name: ctb-ml
+    command: ["python", "-m", "ml.server", "--host", "0.0.0.0", "--port", "8500"]
+    ports:
+      - "127.0.0.1:8500:8500"
+    volumes:
+      - .:/app
+    profiles: ["ml"]
+
+  # Metrics + dashboards (E5-US2):  docker compose --profile observability up -d
+  prometheus:
+    image: prom/prometheus:v2.53.0
+    container_name: ctb-prometheus
+    volumes:
+      - ./infra/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./infra/alerts.yml:/etc/prometheus/alerts.yml:ro
+    ports:
+      - "127.0.0.1:9090:9090"
+    profiles: ["observability"]
+
+  grafana:
+    image: grafana/grafana:11.1.0
+    container_name: ctb-grafana
+    depends_on:
+      - prometheus
+    ports:
+      - "127.0.0.1:3000:3000"
+    profiles: ["observability"]
+
 volumes:
   timescale_data:
   redis_data:

@@ -1,0 +1,34 @@
+//@version=6
+// BTC 200-day moving average trend filter.
+// Long when the daily close is >= 1% above the 200D SMA, flat when it is <= 3% below.
+// Holds between the bands. Never shorts. Orders fill on the next bar's open.
+strategy("BTC 200D MA Trend", overlay = true,
+     initial_capital = 10000,
+     default_qty_type = strategy.percent_of_equity,
+     default_qty_value = 10,
+     commission_type = strategy.commission.percent,
+     commission_value = 0.1,
+     pyramiding = 0,
+     process_orders_on_close = false,
+     calc_on_every_tick = false)
+
+maLength = input.int(200, "MA length")
+entryPct = input.float(1.0, "Entry % above MA") / 100
+exitPct  = input.float(3.0, "Exit % below MA") / 100
+
+ma    = ta.sma(close, maLength)
+upper = ma * (1 + entryPct)
+lower = ma * (1 - exitPct)
+
+enterLong = not na(ma) and close >= upper
+exitLong  = not na(ma) and close <= lower
+
+if barstate.isconfirmed
+    if enterLong and strategy.position_size == 0
+        strategy.entry("Long", strategy.long)
+    if exitLong and strategy.position_size > 0
+        strategy.close("Long")
+
+plot(ma, "200D SMA", color = color.orange, linewidth = 2)
+plot(upper, "Entry band", color = color.new(color.green, 40))
+plot(lower, "Exit band", color = color.new(color.red, 40))
