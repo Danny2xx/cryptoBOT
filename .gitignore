@@ -16,3 +16,7 @@ htmlcov/
 
 # Logs
 *.log
+
+# Paper bot runtime state (SQLite journal) and kill-switch file
+runtime/
+PAUSE

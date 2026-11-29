@@ -13,6 +13,7 @@ doesn't need to re-derive them, and gives the PM/sponsor a paper trail for phase
 | # | Decision | Status |
 |---|----------|--------|
 | [0001](0001-event-bus-and-datastore.md) | Event bus & data store: Redis + TimescaleDB via Docker | Decided — VPS/homelab question open |
+| [0002](0002-interim-ma200-paper-bot.md) | Interim MA200 paper bot on Alpaca (paper only) | Decided |
 
 ## Format for new entries
 

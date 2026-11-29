@@ -91,6 +91,14 @@ Programme window: **1 Jun – 4 Aug 2026**. Today = Mon 15 Jun = start of **Week
 
 ---
 
+## Merged: MA200 paper bot (see ADR 0002)
+- [x] MA200 trend strategy + Pine backtest (`strategies/`), with unit tests
+- [x] Pre-trade checks: cash, pending orders, daily loss limit, PAUSE file (part of E4-US4)
+- [x] Paper-only Alpaca adapter, dry-run default, typed `YES` confirmation before submit
+- [x] Run journal + status command (`observability/`); duplicate-order guard (part of E4-US6)
+- [ ] Port `ma200_trend` onto the E3-US1 strategy interface once it exists
+- [ ] Move the journal from SQLite to TimescaleDB once Epic 2 persistence exists
+
 ## Ongoing / Always
 - [ ] Weekly written status update in Team 1 - CTB (done / in progress / blocked / decisions made)
 - [ ] New significant decisions → `docs/decisions/NNNN-*.md`

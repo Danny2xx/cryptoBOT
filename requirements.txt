@@ -1,3 +1,4 @@
 redis
 psycopg2-binary
 python-dotenv
+alpaca-py>=0.30
